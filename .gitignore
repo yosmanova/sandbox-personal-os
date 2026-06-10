@@ -1,0 +1,22 @@
+# Зависимости
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Секреты и переменные окружения
+.env
+.env.local
+*.key
+
+# Системные файлы macOS
+.DS_Store
+
+# Логи
+*.log
+npm-debug.log*
+
+# Редакторы
+.vscode/
+.idea/
